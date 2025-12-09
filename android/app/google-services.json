@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "658537101600",
+    "project_id": "portal-berita-firebase-ba55a",
+    "storage_bucket": "portal-berita-firebase-ba55a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:658537101600:android:7a15bbccec4c0b3be4bf45",
+        "android_client_info": {
+          "package_name": "com.example.portal_berita_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEaKx95NHuCGM2j0BL-naZGV3E7feEEwE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
